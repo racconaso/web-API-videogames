@@ -24,7 +24,9 @@ const QuienesSomosPage = () => {
               }}
             />
             <h3>{member.name}</h3>
-            <p>{member.bio}</p>
+            <p>{member.bio1}</p>
+            <p>{member.bio2}</p>
+            <p>{member.bio3}</p>
           </article>
         ))}
       </div>
